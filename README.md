@@ -16,14 +16,6 @@ Word Explorer is a React + Vite application that displays word suggestions as th
 - Keyboard navigation with the up/down arrow keys
 - Enter to select and Escape to close
 
-## Run locally
-
-```powershell
-cd C:\Users\HP\Desktop\Blog_website\My-blog-website
-npm install
-npm run dev
-```
-
 Open the local URL printed by Vite, normally `http://localhost:5173`.
 
 ## Trie data structure
